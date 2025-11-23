@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cris_Web - Contacto</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Cris_Web</h1>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html" class="btn-contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card fade-in">
+      <h2>Contacto</h2>
+      <p>Escríbeme un mensaje y te responderé.</p>
+
+      <form id="contactForm" class="form">
+        <label>Nombre
+          <input type="text" name="nombre" id="nombre" required>
+        </label>
+
+        <label>Email
+          <input type="email" name="email" id="email" required>
+        </label>
+
+        <label>Mensaje
+          <textarea name="mensaje" id="mensaje" rows="6" required></textarea>
+        </label>
+
+        <input type="hidden" name="action" value="enviar_contacto">
+        <button type="submit" class="button">Enviar mensaje</button>
+        <div id="formMessage" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Cris_Web</p>
+    </div>
+  </footer>
+</body>
+</html>
